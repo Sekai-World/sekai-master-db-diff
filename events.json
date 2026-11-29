@@ -122551,5 +122551,571 @@
       }
     ],
     "eventBreakTimeId": 2
+  },
+  {
+    "id": 228,
+    "eventType": "marathon",
+    "name": "Spark the Pulse",
+    "assetbundleName": "event_pulse_2026",
+    "bgmAssetbundleName": "event\/event_pulse_2026\/bgm\/event_pulse_2026_top",
+    "eventPointAssetbundleName": "icon_point",
+    "eventOnlyComponentDisplayStartAt": 1796007600000,
+    "startAt": 1796018400000,
+    "aggregateAt": 1796817599000,
+    "rankingAnnounceAt": 1796818199000,
+    "distributionStartAt": 1796867999000,
+    "eventOnlyComponentDisplayEndAt": 1796957999000,
+    "closedAt": 1796968799000,
+    "distributionEndAt": 1798124399000,
+    "virtualLiveId": 527,
+    "unit": "street",
+    "isCountLeaderCharacterPlay": false,
+    "eventRankingRewardRanges": [
+      {
+        "id": 7077,
+        "eventId": 228,
+        "fromRank": 1,
+        "toRank": 1,
+        "isToRankBorder": false,
+        "eventRankingRewards": [
+          {
+            "id": 7657,
+            "eventRankingRewardRangeId": 7077,
+            "seq": 1,
+            "resourceBoxId": 7279,
+            "rewardConditionType": "none"
+          }
+        ]
+      },
+      {
+        "id": 7078,
+        "eventId": 228,
+        "fromRank": 2,
+        "toRank": 2,
+        "isToRankBorder": false,
+        "eventRankingRewards": [
+          {
+            "id": 7658,
+            "eventRankingRewardRangeId": 7078,
+            "seq": 1,
+            "resourceBoxId": 7280,
+            "rewardConditionType": "none"
+          }
+        ]
+      },
+      {
+        "id": 7079,
+        "eventId": 228,
+        "fromRank": 3,
+        "toRank": 3,
+        "isToRankBorder": false,
+        "eventRankingRewards": [
+          {
+            "id": 7659,
+            "eventRankingRewardRangeId": 7079,
+            "seq": 1,
+            "resourceBoxId": 7281,
+            "rewardConditionType": "none"
+          }
+        ]
+      },
+      {
+        "id": 7080,
+        "eventId": 228,
+        "fromRank": 4,
+        "toRank": 4,
+        "isToRankBorder": false,
+        "eventRankingRewards": [
+          {
+            "id": 7660,
+            "eventRankingRewardRangeId": 7080,
+            "seq": 1,
+            "resourceBoxId": 7282,
+            "rewardConditionType": "none"
+          }
+        ]
+      },
+      {
+        "id": 7081,
+        "eventId": 228,
+        "fromRank": 5,
+        "toRank": 5,
+        "isToRankBorder": false,
+        "eventRankingRewards": [
+          {
+            "id": 7661,
+            "eventRankingRewardRangeId": 7081,
+            "seq": 1,
+            "resourceBoxId": 7283,
+            "rewardConditionType": "none"
+          }
+        ]
+      },
+      {
+        "id": 7082,
+        "eventId": 228,
+        "fromRank": 6,
+        "toRank": 6,
+        "isToRankBorder": false,
+        "eventRankingRewards": [
+          {
+            "id": 7662,
+            "eventRankingRewardRangeId": 7082,
+            "seq": 1,
+            "resourceBoxId": 7284,
+            "rewardConditionType": "none"
+          }
+        ]
+      },
+      {
+        "id": 7083,
+        "eventId": 228,
+        "fromRank": 7,
+        "toRank": 7,
+        "isToRankBorder": false,
+        "eventRankingRewards": [
+          {
+            "id": 7663,
+            "eventRankingRewardRangeId": 7083,
+            "seq": 1,
+            "resourceBoxId": 7285,
+            "rewardConditionType": "none"
+          }
+        ]
+      },
+      {
+        "id": 7084,
+        "eventId": 228,
+        "fromRank": 8,
+        "toRank": 8,
+        "isToRankBorder": false,
+        "eventRankingRewards": [
+          {
+            "id": 7664,
+            "eventRankingRewardRangeId": 7084,
+            "seq": 1,
+            "resourceBoxId": 7286,
+            "rewardConditionType": "none"
+          }
+        ]
+      },
+      {
+        "id": 7085,
+        "eventId": 228,
+        "fromRank": 9,
+        "toRank": 9,
+        "isToRankBorder": false,
+        "eventRankingRewards": [
+          {
+            "id": 7665,
+            "eventRankingRewardRangeId": 7085,
+            "seq": 1,
+            "resourceBoxId": 7287,
+            "rewardConditionType": "none"
+          }
+        ]
+      },
+      {
+        "id": 7086,
+        "eventId": 228,
+        "fromRank": 10,
+        "toRank": 10,
+        "isToRankBorder": false,
+        "eventRankingRewards": [
+          {
+            "id": 7666,
+            "eventRankingRewardRangeId": 7086,
+            "seq": 1,
+            "resourceBoxId": 7288,
+            "rewardConditionType": "none"
+          }
+        ]
+      },
+      {
+        "id": 7087,
+        "eventId": 228,
+        "fromRank": 11,
+        "toRank": 20,
+        "isToRankBorder": false,
+        "eventRankingRewards": [
+          {
+            "id": 7667,
+            "eventRankingRewardRangeId": 7087,
+            "seq": 1,
+            "resourceBoxId": 7289,
+            "rewardConditionType": "none"
+          }
+        ]
+      },
+      {
+        "id": 7088,
+        "eventId": 228,
+        "fromRank": 21,
+        "toRank": 30,
+        "isToRankBorder": false,
+        "eventRankingRewards": [
+          {
+            "id": 7668,
+            "eventRankingRewardRangeId": 7088,
+            "seq": 1,
+            "resourceBoxId": 7290,
+            "rewardConditionType": "none"
+          }
+        ]
+      },
+      {
+        "id": 7089,
+        "eventId": 228,
+        "fromRank": 31,
+        "toRank": 40,
+        "isToRankBorder": false,
+        "eventRankingRewards": [
+          {
+            "id": 7669,
+            "eventRankingRewardRangeId": 7089,
+            "seq": 1,
+            "resourceBoxId": 7291,
+            "rewardConditionType": "none"
+          }
+        ]
+      },
+      {
+        "id": 7090,
+        "eventId": 228,
+        "fromRank": 41,
+        "toRank": 50,
+        "isToRankBorder": false,
+        "eventRankingRewards": [
+          {
+            "id": 7670,
+            "eventRankingRewardRangeId": 7090,
+            "seq": 1,
+            "resourceBoxId": 7292,
+            "rewardConditionType": "none"
+          }
+        ]
+      },
+      {
+        "id": 7091,
+        "eventId": 228,
+        "fromRank": 51,
+        "toRank": 100,
+        "isToRankBorder": true,
+        "eventRankingRewards": [
+          {
+            "id": 7671,
+            "eventRankingRewardRangeId": 7091,
+            "seq": 1,
+            "resourceBoxId": 7293,
+            "rewardConditionType": "none"
+          }
+        ]
+      },
+      {
+        "id": 7092,
+        "eventId": 228,
+        "fromRank": 101,
+        "toRank": 200,
+        "isToRankBorder": true,
+        "eventRankingRewards": [
+          {
+            "id": 7672,
+            "eventRankingRewardRangeId": 7092,
+            "seq": 1,
+            "resourceBoxId": 7294,
+            "rewardConditionType": "none"
+          }
+        ]
+      },
+      {
+        "id": 7093,
+        "eventId": 228,
+        "fromRank": 201,
+        "toRank": 300,
+        "isToRankBorder": true,
+        "eventRankingRewards": [
+          {
+            "id": 7673,
+            "eventRankingRewardRangeId": 7093,
+            "seq": 1,
+            "resourceBoxId": 7295,
+            "rewardConditionType": "none"
+          }
+        ]
+      },
+      {
+        "id": 7094,
+        "eventId": 228,
+        "fromRank": 301,
+        "toRank": 400,
+        "isToRankBorder": true,
+        "eventRankingRewards": [
+          {
+            "id": 7674,
+            "eventRankingRewardRangeId": 7094,
+            "seq": 1,
+            "resourceBoxId": 7296,
+            "rewardConditionType": "none"
+          }
+        ]
+      },
+      {
+        "id": 7095,
+        "eventId": 228,
+        "fromRank": 401,
+        "toRank": 500,
+        "isToRankBorder": true,
+        "eventRankingRewards": [
+          {
+            "id": 7675,
+            "eventRankingRewardRangeId": 7095,
+            "seq": 1,
+            "resourceBoxId": 7297,
+            "rewardConditionType": "none"
+          }
+        ]
+      },
+      {
+        "id": 7096,
+        "eventId": 228,
+        "fromRank": 501,
+        "toRank": 1000,
+        "isToRankBorder": true,
+        "eventRankingRewards": [
+          {
+            "id": 7676,
+            "eventRankingRewardRangeId": 7096,
+            "seq": 1,
+            "resourceBoxId": 7298,
+            "rewardConditionType": "none"
+          }
+        ]
+      },
+      {
+        "id": 7097,
+        "eventId": 228,
+        "fromRank": 1001,
+        "toRank": 1500,
+        "isToRankBorder": true,
+        "eventRankingRewards": [
+          {
+            "id": 7677,
+            "eventRankingRewardRangeId": 7097,
+            "seq": 1,
+            "resourceBoxId": 7299,
+            "rewardConditionType": "none"
+          }
+        ]
+      },
+      {
+        "id": 7098,
+        "eventId": 228,
+        "fromRank": 1501,
+        "toRank": 2000,
+        "isToRankBorder": true,
+        "eventRankingRewards": [
+          {
+            "id": 7678,
+            "eventRankingRewardRangeId": 7098,
+            "seq": 1,
+            "resourceBoxId": 7300,
+            "rewardConditionType": "none"
+          }
+        ]
+      },
+      {
+        "id": 7099,
+        "eventId": 228,
+        "fromRank": 2001,
+        "toRank": 2500,
+        "isToRankBorder": true,
+        "eventRankingRewards": [
+          {
+            "id": 7679,
+            "eventRankingRewardRangeId": 7099,
+            "seq": 1,
+            "resourceBoxId": 7301,
+            "rewardConditionType": "none"
+          }
+        ]
+      },
+      {
+        "id": 7100,
+        "eventId": 228,
+        "fromRank": 2501,
+        "toRank": 3000,
+        "isToRankBorder": true,
+        "eventRankingRewards": [
+          {
+            "id": 7680,
+            "eventRankingRewardRangeId": 7100,
+            "seq": 1,
+            "resourceBoxId": 7302,
+            "rewardConditionType": "none"
+          }
+        ]
+      },
+      {
+        "id": 7101,
+        "eventId": 228,
+        "fromRank": 3001,
+        "toRank": 4000,
+        "isToRankBorder": true,
+        "eventRankingRewards": [
+          {
+            "id": 7681,
+            "eventRankingRewardRangeId": 7101,
+            "seq": 1,
+            "resourceBoxId": 7303,
+            "rewardConditionType": "none"
+          }
+        ]
+      },
+      {
+        "id": 7102,
+        "eventId": 228,
+        "fromRank": 4001,
+        "toRank": 5000,
+        "isToRankBorder": true,
+        "eventRankingRewards": [
+          {
+            "id": 7682,
+            "eventRankingRewardRangeId": 7102,
+            "seq": 1,
+            "resourceBoxId": 7304,
+            "rewardConditionType": "none"
+          }
+        ]
+      },
+      {
+        "id": 7103,
+        "eventId": 228,
+        "fromRank": 5001,
+        "toRank": 10000,
+        "isToRankBorder": true,
+        "eventRankingRewards": [
+          {
+            "id": 7683,
+            "eventRankingRewardRangeId": 7103,
+            "seq": 1,
+            "resourceBoxId": 7305,
+            "rewardConditionType": "none"
+          }
+        ]
+      },
+      {
+        "id": 7104,
+        "eventId": 228,
+        "fromRank": 10001,
+        "toRank": 20000,
+        "isToRankBorder": true,
+        "eventRankingRewards": [
+          {
+            "id": 7684,
+            "eventRankingRewardRangeId": 7104,
+            "seq": 1,
+            "resourceBoxId": 7306,
+            "rewardConditionType": "none"
+          }
+        ]
+      },
+      {
+        "id": 7105,
+        "eventId": 228,
+        "fromRank": 20001,
+        "toRank": 30000,
+        "isToRankBorder": true,
+        "eventRankingRewards": [
+          {
+            "id": 7685,
+            "eventRankingRewardRangeId": 7105,
+            "seq": 1,
+            "resourceBoxId": 7307,
+            "rewardConditionType": "none"
+          }
+        ]
+      },
+      {
+        "id": 7106,
+        "eventId": 228,
+        "fromRank": 30001,
+        "toRank": 40000,
+        "isToRankBorder": true,
+        "eventRankingRewards": [
+          {
+            "id": 7686,
+            "eventRankingRewardRangeId": 7106,
+            "seq": 1,
+            "resourceBoxId": 7308,
+            "rewardConditionType": "none"
+          }
+        ]
+      },
+      {
+        "id": 7107,
+        "eventId": 228,
+        "fromRank": 40001,
+        "toRank": 50000,
+        "isToRankBorder": true,
+        "eventRankingRewards": [
+          {
+            "id": 7687,
+            "eventRankingRewardRangeId": 7107,
+            "seq": 1,
+            "resourceBoxId": 7309,
+            "rewardConditionType": "none"
+          }
+        ]
+      },
+      {
+        "id": 7108,
+        "eventId": 228,
+        "fromRank": 50001,
+        "toRank": 100000,
+        "isToRankBorder": true,
+        "eventRankingRewards": [
+          {
+            "id": 7688,
+            "eventRankingRewardRangeId": 7108,
+            "seq": 1,
+            "resourceBoxId": 7310,
+            "rewardConditionType": "none"
+          }
+        ]
+      },
+      {
+        "id": 7109,
+        "eventId": 228,
+        "fromRank": 100001,
+        "toRank": 200000,
+        "isToRankBorder": true,
+        "eventRankingRewards": [
+          {
+            "id": 7689,
+            "eventRankingRewardRangeId": 7109,
+            "seq": 1,
+            "resourceBoxId": 7311,
+            "rewardConditionType": "none"
+          }
+        ]
+      },
+      {
+        "id": 7110,
+        "eventId": 228,
+        "fromRank": 200001,
+        "toRank": 300000,
+        "isToRankBorder": true,
+        "eventRankingRewards": [
+          {
+            "id": 7690,
+            "eventRankingRewardRangeId": 7110,
+            "seq": 1,
+            "resourceBoxId": 7312,
+            "rewardConditionType": "none"
+          }
+        ]
+      }
+    ],
+    "eventBreakTimeId": 2
   }
 ]
