@@ -871,7 +871,8 @@
     "platform": "all",
     "title": "【11月6日18時20分追記】イベント「Vivid BAD SQUAD Memories」のイベント交換所における一部アイテムの交換バッジ数が想定よりも高く設定されている不具合について",
     "path": "information\/index.html?id=bug_event221_exchange_20261021_add2",
-    "startAt": 1793956800000
+    "startAt": 1793956800000,
+    "endAt": 1795954500000
   },
   {
     "id": 6744,
@@ -883,7 +884,8 @@
     "platform": "all",
     "title": "「チアフルカーニバルイベントテストイベント」カスタムルームで一時的に発生していた不具合について",
     "path": "information\/index.html?id=bug_event224_20261109",
-    "startAt": 1794234600000
+    "startAt": 1794234600000,
+    "endAt": 1796065200000
   },
   {
     "id": 6746,
@@ -966,19 +968,6 @@
     "startAt": 1795055400000
   },
   {
-    "id": 6768,
-    "seq": 1,
-    "displayOrder": 92230,
-    "informationType": "normal",
-    "informationTag": "information",
-    "browseType": "internal",
-    "platform": "all",
-    "title": "11月20日20時よりWEBラジオ番組「セカラジ#78」を配信！",
-    "path": "information\/index.html?id=info_webradio_sekarazi_78_20261120",
-    "startAt": 1795057200000,
-    "endAt": 1795719600000
-  },
-  {
     "id": 6771,
     "seq": 1,
     "displayOrder": 92260,
@@ -1016,6 +1005,7 @@
     "title": "11月28日、29日より「コネクトライブ AWAKE Real Pulse」開催！",
     "path": "information\/index.html?id=info_virtuallive525_connectlive_notice",
     "startAt": 1795154400000,
+    "endAt": 1795954500000,
     "bannerAssetbundleName": "banner_news_virtuallive525_connectlive"
   },
   {
@@ -1059,19 +1049,6 @@
     "startAt": 1795489200000,
     "endAt": 1796266800000,
     "bannerAssetbundleName": "banner_news_gacha4067"
-  },
-  {
-    "id": 6792,
-    "seq": 1,
-    "displayOrder": 92450,
-    "informationType": "normal",
-    "informationTag": "update",
-    "browseType": "internal",
-    "platform": "all",
-    "title": "「v7.1.1」アップデートおよびメンテナンスのご案内",
-    "path": "information\/index.html?id=info_update_v7-1-1_notice",
-    "startAt": 1795489200000,
-    "endAt": 1795771800000
   },
   {
     "id": 6793,
@@ -1219,7 +1196,8 @@
     "platform": "all",
     "title": "【11月24日11時30分追記】アプリバージョン「v7.1.0」までに確認している不具合について",
     "path": "information\/index.html?id=bug_summary_to_v7-1-0_add8",
-    "startAt": 1795487400000
+    "startAt": 1795487400000,
+    "endAt": 1795954500000
   },
   {
     "id": 6808,
@@ -1286,20 +1264,6 @@
     "path": "information\/index.html?id=livemission_reset_announce_202612",
     "startAt": 1795748400000,
     "endAt": 1796050800000
-  },
-  {
-    "id": 6813,
-    "seq": 1,
-    "displayOrder": 92600,
-    "informationType": "normal",
-    "informationTag": "gacha",
-    "browseType": "internal",
-    "platform": "all",
-    "title": "予告、「[AWAKE Real Pulse 開催記念]プレミアムプレゼントガチャ」開催について",
-    "path": "information\/index.html?id=info_gacha4072_notice",
-    "startAt": 1795748400000,
-    "endAt": 1795834800000,
-    "bannerAssetbundleName": "banner_news_gacha4072"
   },
   {
     "id": 6814,
@@ -1384,6 +1348,58 @@
     "bannerAssetbundleName": "banner_news_mysekai_bestselection42"
   },
   {
+    "id": 6820,
+    "seq": 1,
+    "displayOrder": 29620,
+    "informationType": "bug",
+    "informationTag": "bug",
+    "browseType": "internal",
+    "platform": "all",
+    "title": "【11月29日21時15分追記】アプリバージョン「v7.1.0」までに確認している不具合について",
+    "path": "information\/index.html?id=bug_summary_to_v7-1-0_add9",
+    "startAt": 1795954500000
+  },
+  {
+    "id": 6821,
+    "seq": 1,
+    "displayOrder": 92670,
+    "informationType": "normal",
+    "informationTag": "information",
+    "browseType": "internal",
+    "platform": "all",
+    "title": "【11月29日21時15分追記】本日13時･18時より「コネクトライブ AWAKE Real Pulse」DAY2を開催！",
+    "path": "information\/index.html?id=info_virtuallive525_connectlive_remind_day2_add1",
+    "startAt": 1795954500000,
+    "endAt": 1796104800000,
+    "bannerAssetbundleName": "banner_news_virtuallive525_connectlive"
+  },
+  {
+    "id": 6822,
+    "seq": 1,
+    "displayOrder": 92690,
+    "informationType": "normal",
+    "informationTag": "information",
+    "browseType": "internal",
+    "platform": "all",
+    "title": "「コネクトライブ AWAKE Real Pulse」に関するアンケートへのご協力のお願い",
+    "path": "information\/index.html?id=info_questionnaire_20261129",
+    "startAt": 1795955400000,
+    "endAt": 1796137200000
+  },
+  {
+    "id": 6823,
+    "seq": 1,
+    "displayOrder": 92680,
+    "informationType": "normal",
+    "informationTag": "information",
+    "browseType": "external",
+    "platform": "all",
+    "title": "【回答時間：約5分】アンケートはコチラ！",
+    "path": "https:\/\/questant.jp\/q\/891DGHOK?id={userId}",
+    "startAt": 1795955400000,
+    "endAt": 1796137200000
+  },
+  {
     "id": 6824,
     "seq": 1,
     "displayOrder": 92615,
@@ -1406,5 +1422,18 @@
     "title": "【11月26日12時30分追記】【重要】「みんなでライブ」の機能メンテナンスによる一時的な利用停止と次回以降のイベントの対応について",
     "path": "information\/index.html?id=info_maintenance_multilive_20261118_add3",
     "startAt": 1795663800000
+  },
+  {
+    "id": 6839,
+    "seq": 1,
+    "displayOrder": 29615,
+    "informationType": "bug",
+    "informationTag": "bug",
+    "browseType": "internal",
+    "platform": "all",
+    "title": "【11月28日21時30分追記】11月28日12時30分ごろに「コネクトライブ AWAKE Real Pulse」において一時的に発生していた、公演会場が異なる不具合と補てんについて",
+    "path": "information\/index.html?id=bug_virtuallive525_connectlive_add1",
+    "startAt": 1795869000000,
+    "bannerAssetbundleName": "banner_news_virtuallive525_connectlive"
   }
 ]
