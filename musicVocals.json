@@ -33711,6 +33711,42 @@
     "archivePublishedAt": 1791266400000
   },
   {
+    "id": 1326,
+    "musicId": 769,
+    "musicVocalType": "original_song",
+    "seq": 101,
+    "releaseConditionId": 5,
+    "caption": "バーチャル・シンガーver.",
+    "characters": [
+      {
+        "id": 2194,
+        "musicId": 769,
+        "musicVocalId": 1326,
+        "characterType": "game_character",
+        "characterId": 22,
+        "seq": 7690
+      },
+      {
+        "id": 4220,
+        "musicId": 769,
+        "musicVocalId": 1326,
+        "characterType": "outside_character",
+        "characterId": 9,
+        "seq": 7691
+      },
+      {
+        "id": 4221,
+        "musicId": 769,
+        "musicVocalId": 1326,
+        "characterType": "outside_character",
+        "characterId": 46,
+        "seq": 7692
+      }
+    ],
+    "assetbundleName": "vs_0769_01",
+    "archivePublishedAt": 1796821500000
+  },
+  {
     "id": 1330,
     "musicId": 773,
     "musicVocalType": "original_song",
@@ -54052,5 +54088,57 @@
     ],
     "assetbundleName": "se_0797_01",
     "archivePublishedAt": 1796104800000
+  },
+  {
+    "id": 2142,
+    "musicId": 769,
+    "musicVocalType": "sekai",
+    "seq": 201,
+    "releaseConditionId": 5,
+    "caption": "セカイver.",
+    "characters": [
+      {
+        "id": 4222,
+        "musicId": 769,
+        "musicVocalId": 2142,
+        "characterType": "game_character",
+        "characterId": 12,
+        "seq": 7693
+      },
+      {
+        "id": 4223,
+        "musicId": 769,
+        "musicVocalId": 2142,
+        "characterType": "game_character",
+        "characterId": 22,
+        "seq": 7694
+      },
+      {
+        "id": 4224,
+        "musicId": 769,
+        "musicVocalId": 2142,
+        "characterType": "game_character",
+        "characterId": 9,
+        "seq": 7695
+      },
+      {
+        "id": 4225,
+        "musicId": 769,
+        "musicVocalId": 2142,
+        "characterType": "game_character",
+        "characterId": 10,
+        "seq": 7696
+      },
+      {
+        "id": 4226,
+        "musicId": 769,
+        "musicVocalId": 2142,
+        "characterType": "game_character",
+        "characterId": 11,
+        "seq": 7697
+      }
+    ],
+    "assetbundleName": "se_0769_01",
+    "archivePublishedAt": 1796821500000
   }
 ]
