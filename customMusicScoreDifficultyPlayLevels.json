@@ -3,36 +3,42 @@
     "id": 1,
     "musicDifficultyType": "easy",
     "minPlayLevel": 5,
-    "maxPlayLevel": 10
+    "maxPlayLevel": 10,
+    "isAllowedMaxPlus": false
   },
   {
     "id": 2,
     "musicDifficultyType": "normal",
     "minPlayLevel": 10,
-    "maxPlayLevel": 16
+    "maxPlayLevel": 16,
+    "isAllowedMaxPlus": false
   },
   {
     "id": 3,
     "musicDifficultyType": "hard",
     "minPlayLevel": 15,
-    "maxPlayLevel": 25
+    "maxPlayLevel": 25,
+    "isAllowedMaxPlus": false
   },
   {
     "id": 4,
     "musicDifficultyType": "expert",
     "minPlayLevel": 21,
-    "maxPlayLevel": 32
+    "maxPlayLevel": 32,
+    "isAllowedMaxPlus": false
   },
   {
     "id": 5,
     "musicDifficultyType": "master",
     "minPlayLevel": 25,
-    "maxPlayLevel": 37
+    "maxPlayLevel": 37,
+    "isAllowedMaxPlus": true
   },
   {
     "id": 6,
     "musicDifficultyType": "append",
     "minPlayLevel": 5,
-    "maxPlayLevel": 38
+    "maxPlayLevel": 38,
+    "isAllowedMaxPlus": false
   }
 ]
