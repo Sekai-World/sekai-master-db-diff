@@ -76884,5 +76884,117 @@
       }
     ],
     "cardEpisodePartType": "second_part"
+  },
+  {
+    "id": 2897,
+    "seq": 1,
+    "cardId": 1512,
+    "title": "サイドストーリー（前編）",
+    "scenarioId": "022059_rin01",
+    "assetbundleName": "res022_no059",
+    "releaseConditionId": 1,
+    "power1BonusFixed": 240,
+    "power2BonusFixed": 240,
+    "power3BonusFixed": 240,
+    "rewardResourceBoxIds": [
+      3
+    ],
+    "costs": [
+      {
+        "resourceId": 5,
+        "resourceType": "material",
+        "quantity": 1000
+      }
+    ],
+    "cardEpisodePartType": "first_part"
+  },
+  {
+    "id": 2898,
+    "seq": 2,
+    "cardId": 1512,
+    "title": "サイドストーリー（後編）",
+    "scenarioId": "022059_rin02",
+    "assetbundleName": "res022_no059",
+    "releaseConditionId": 31512,
+    "power1BonusFixed": 550,
+    "power2BonusFixed": 550,
+    "power3BonusFixed": 550,
+    "rewardResourceBoxIds": [
+      4
+    ],
+    "costs": [
+      {
+        "resourceId": 5,
+        "resourceType": "material",
+        "quantity": 4000
+      },
+      {
+        "resourceId": 10,
+        "resourceType": "material",
+        "quantity": 1200
+      },
+      {
+        "resourceId": 14,
+        "resourceType": "material",
+        "quantity": 120
+      }
+    ],
+    "cardEpisodePartType": "second_part"
+  },
+  {
+    "id": 2899,
+    "seq": 1,
+    "cardId": 1513,
+    "title": "サイドストーリー（前編）",
+    "scenarioId": "023060_len01",
+    "assetbundleName": "res023_no060",
+    "releaseConditionId": 1,
+    "power1BonusFixed": 240,
+    "power2BonusFixed": 240,
+    "power3BonusFixed": 240,
+    "rewardResourceBoxIds": [
+      3
+    ],
+    "costs": [
+      {
+        "resourceId": 1,
+        "resourceType": "material",
+        "quantity": 1000
+      }
+    ],
+    "cardEpisodePartType": "first_part"
+  },
+  {
+    "id": 2900,
+    "seq": 2,
+    "cardId": 1513,
+    "title": "サイドストーリー（後編）",
+    "scenarioId": "023060_len02",
+    "assetbundleName": "res023_no060",
+    "releaseConditionId": 31513,
+    "power1BonusFixed": 550,
+    "power2BonusFixed": 550,
+    "power3BonusFixed": 550,
+    "rewardResourceBoxIds": [
+      4
+    ],
+    "costs": [
+      {
+        "resourceId": 1,
+        "resourceType": "material",
+        "quantity": 4000
+      },
+      {
+        "resourceId": 6,
+        "resourceType": "material",
+        "quantity": 1200
+      },
+      {
+        "resourceId": 14,
+        "resourceType": "material",
+        "quantity": 120
+      }
+    ],
+    "cardEpisodePartType": "second_part"
   }
 ]
