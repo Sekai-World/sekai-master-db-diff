@@ -11,17 +11,6 @@
     "url": "https:\/\/pjsekai.sega.jp\/index.html"
   },
   {
-    "homeBannerId": 1728,
-    "seq": 170,
-    "homeBannerType": "event",
-    "name": "[イベント]ワンダショ箱イベ(類)_イベントバナー",
-    "assetbundleName": "event_grotesque_2026",
-    "transitionDestinationType": "event",
-    "transitionDestinationId": 229,
-    "startAt": 1796968800000,
-    "endAt": 1797832799000
-  },
-  {
     "homeBannerId": 1735,
     "seq": 70,
     "homeBannerType": "general",
@@ -64,5 +53,26 @@
     "transitionDestinationId": 4083,
     "startAt": 1797822000000,
     "endAt": 1798253999000
+  },
+  {
+    "homeBannerId": 1739,
+    "seq": 100,
+    "homeBannerType": "event",
+    "name": "[イベント]25時、ナイトコードで。 Memories_イベントバナー",
+    "assetbundleName": "event_memories_nig_2026",
+    "transitionDestinationType": "event",
+    "transitionDestinationId": 230,
+    "startAt": 1797832800000,
+    "endAt": 1798264799000
+  },
+  {
+    "homeBannerId": 1740,
+    "seq": 200,
+    "homeBannerType": "general",
+    "name": "セカイへようこそ大作戦！！_ホームバナーニーゴ",
+    "assetbundleName": "banner_cp_invite_friends_memories_nig",
+    "transitionDestinationType": "friend_invitation_campaign",
+    "startAt": 1797832800000,
+    "endAt": 1798264799000
   }
 ]
