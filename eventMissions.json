@@ -21071,5 +21071,143 @@
     "eventMissionSelectableRewardGroupId": 2,
     "sentence": "7つのミッションを全て達成しよう。",
     "rewards": []
+  },
+  {
+    "id": 1201,
+    "eventId": 231,
+    "seq": 1,
+    "eventMissionType": "live_clear_daily",
+    "eventMissionCategory": "normal",
+    "requirement1": 5,
+    "sentence": "累計5日ライブを1日1回クリアしよう。",
+    "rewards": [
+      {
+        "id": 21126,
+        "missionType": "event_mission",
+        "missionId": 1201,
+        "seq": 1,
+        "resourceBoxId": 8004
+      }
+    ]
+  },
+  {
+    "id": 1202,
+    "eventId": 231,
+    "seq": 2,
+    "eventMissionType": "any_live_clear",
+    "eventMissionCategory": "normal",
+    "requirement1": 30,
+    "sentence": "ライブを30回クリアしよう。",
+    "rewards": [
+      {
+        "id": 21127,
+        "missionType": "event_mission",
+        "missionId": 1202,
+        "seq": 1,
+        "resourceBoxId": 8004
+      }
+    ]
+  },
+  {
+    "id": 1203,
+    "eventId": 231,
+    "seq": 3,
+    "eventMissionType": "live_clear_full_combo",
+    "eventMissionCategory": "normal",
+    "requirement1": 5,
+    "sentence": "ライブで楽曲をフルコンボで5回クリアしよう。",
+    "rewards": [
+      {
+        "id": 21128,
+        "missionType": "event_mission",
+        "missionId": 1203,
+        "seq": 1,
+        "resourceBoxId": 8004
+      }
+    ]
+  },
+  {
+    "id": 1204,
+    "eventId": 231,
+    "seq": 4,
+    "eventMissionType": "live_clear_different_music",
+    "eventMissionCategory": "normal",
+    "requirement1": 10,
+    "requirement2": 1,
+    "sentence": "ライブで10種類の楽曲をクリアしよう。",
+    "rewards": [
+      {
+        "id": 21129,
+        "missionType": "event_mission",
+        "missionId": 1204,
+        "seq": 1,
+        "resourceBoxId": 8004
+      }
+    ]
+  },
+  {
+    "id": 1205,
+    "eventId": 231,
+    "seq": 5,
+    "eventMissionType": "read_last_event_story_episode",
+    "eventMissionCategory": "normal",
+    "requirement1": 1,
+    "sentence": "イベント「バーチャル・シンガー。 Memories」のイベントストーリー第20話を読もう。",
+    "rewards": [
+      {
+        "id": 21130,
+        "missionType": "event_mission",
+        "missionId": 1205,
+        "seq": 1,
+        "resourceBoxId": 8004
+      }
+    ]
+  },
+  {
+    "id": 1206,
+    "eventId": 231,
+    "seq": 6,
+    "eventMissionType": "consume_event_item",
+    "eventMissionCategory": "normal",
+    "requirement1": 20000,
+    "sentence": "イベント「バーチャル・シンガー Memories」の交換所でバッジを20000個消費しよう。",
+    "rewards": [
+      {
+        "id": 21131,
+        "missionType": "event_mission",
+        "missionId": 1206,
+        "seq": 1,
+        "resourceBoxId": 8004
+      }
+    ]
+  },
+  {
+    "id": 1207,
+    "eventId": 231,
+    "seq": 7,
+    "eventMissionType": "multi_live_clear",
+    "eventMissionCategory": "normal",
+    "requirement1": 5,
+    "sentence": "みんなでライブを5回クリアしよう。",
+    "rewards": [
+      {
+        "id": 21132,
+        "missionType": "event_mission",
+        "missionId": 1207,
+        "seq": 1,
+        "resourceBoxId": 8004
+      }
+    ]
+  },
+  {
+    "id": 1208,
+    "eventId": 231,
+    "seq": 8,
+    "eventMissionType": "achieve_event_mission",
+    "eventMissionCategory": "complete_selectable_reward",
+    "requirement1": 7,
+    "eventMissionSelectableRewardGroupId": 2,
+    "sentence": "7つのミッションを全て達成しよう。",
+    "rewards": []
   }
 ]

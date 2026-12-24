@@ -32118,5 +32118,176 @@
         ]
       }
     ]
+  },
+  {
+    "id": 23,
+    "name": "バーチャル・シンガー Memories開催記念スタンプミッション",
+    "assetbundleName": "vs_memories_pm",
+    "bgmAssetbundleName": "vs_memories_pm_bgm",
+    "selectableLimit": 1,
+    "startAt": 1798254000000,
+    "progressEndAt": 1798685999000,
+    "closedAt": 1798685999000,
+    "distributionEndAt": 1799895599000,
+    "informationId": 6930,
+    "panelMissionSelectionType": "auto",
+    "panelMissionSheetGroups": [
+      {
+        "id": 2301,
+        "panelMissionCampaignId": 23,
+        "name": "ユニット",
+        "selectableLimit": 1,
+        "seq": 1,
+        "panelMissionSheets": [
+          {
+            "id": 230101,
+            "panelMissionSheetGroupId": 2301,
+            "name": "バーチャル・シンガーカード",
+            "seq": 1,
+            "assetbundleName": "sheet_the_memories_vs",
+            "isInitialSelected": false,
+            "panelMissions": [
+              {
+                "id": 23010101,
+                "panelMissionSheetId": 230101,
+                "name": "ユニットの楽曲で\n15回ライブ",
+                "description": "楽曲選択画面のバーチャル・シンガータブに含まれる楽曲で15回ライブしよう。\n※オートライブでもカウントされます。",
+                "seq": 1,
+                "panelMissionType": "unit_live_clear_music",
+                "requirement1": 15,
+                "rewards": [
+                  {
+                    "id": 21133,
+                    "missionType": "panel_mission",
+                    "missionId": 23010101,
+                    "seq": 1,
+                    "resourceBoxId": 2168
+                  }
+                ]
+              },
+              {
+                "id": 23010102,
+                "panelMissionSheetId": 230101,
+                "name": "ユニットメンバーを\n1人以上編成して10回ライブ",
+                "description": "バーチャル・シンガーのメンバーを1人以上ユニットに編成して10回ライブをクリアしよう。\n※オートライブでもカウントされます。",
+                "seq": 2,
+                "panelMissionType": "play_live_with_unit",
+                "requirement1": 10,
+                "rewards": [
+                  {
+                    "id": 21134,
+                    "missionType": "panel_mission",
+                    "missionId": 23010102,
+                    "seq": 1,
+                    "resourceBoxId": 2168
+                  }
+                ]
+              },
+              {
+                "id": 23010103,
+                "panelMissionSheetId": 230101,
+                "name": "ユニットメンバーを\n5回迎える",
+                "description": "バーチャル・シンガーのメンバーを5回迎える。",
+                "seq": 3,
+                "panelMissionType": "unit_collect_card",
+                "requirement1": 5,
+                "rewards": [
+                  {
+                    "id": 21135,
+                    "missionType": "panel_mission",
+                    "missionId": 23010103,
+                    "seq": 1,
+                    "resourceBoxId": 2168
+                  }
+                ]
+              },
+              {
+                "id": 23010104,
+                "panelMissionSheetId": 230101,
+                "name": "10種類の楽曲を\nクリア",
+                "description": "10種類の楽曲をクリアしよう。\n※オートライブでもカウントされます。",
+                "seq": 4,
+                "panelMissionType": "live_clear_with_different_music",
+                "requirement1": 10,
+                "requirement2": 1,
+                "rewards": [
+                  {
+                    "id": 21136,
+                    "missionType": "panel_mission",
+                    "missionId": 23010104,
+                    "seq": 1,
+                    "resourceBoxId": 2168
+                  }
+                ]
+              },
+              {
+                "id": 23010105,
+                "panelMissionSheetId": 230101,
+                "name": "ライブボーナスを\n累計50消費",
+                "description": "ライブボーナスを累計50消費しよう。\n※マイセカイはライブボーナスをスタミナにした場合のみカウントされます。",
+                "seq": 5,
+                "panelMissionType": "consume_boost_count",
+                "requirement1": 50,
+                "rewards": [
+                  {
+                    "id": 21137,
+                    "missionType": "panel_mission",
+                    "missionId": 23010105,
+                    "seq": 1,
+                    "resourceBoxId": 2168
+                  }
+                ]
+              },
+              {
+                "id": 23010106,
+                "panelMissionSheetId": 230101,
+                "name": "イベントP\n累計5万獲得",
+                "description": "イベント「バーチャル・シンガー Memories」でイベントPを累計5万獲得しよう。\n※イベントPは12月30日20時59分まで獲得できます。",
+                "seq": 6,
+                "panelMissionType": "collect_event_point",
+                "requirement1": 50000,
+                "rewards": [
+                  {
+                    "id": 21138,
+                    "missionType": "panel_mission",
+                    "missionId": 23010106,
+                    "seq": 1,
+                    "resourceBoxId": 2168
+                  }
+                ]
+              },
+              {
+                "id": 23010107,
+                "panelMissionSheetId": 230101,
+                "name": "イベント\n「バーチャル・シンガー\n Memories」\nイベント全話完読",
+                "description": "スキップ・早送りせずに\nイベント「バーチャル・シンガー Memories」のイベントストーリー全話を読もう。",
+                "seq": 7,
+                "panelMissionType": "read_all_event_story_episode_without_skip",
+                "requirement1": 20,
+                "requirement2": 1,
+                "rewards": [
+                  {
+                    "id": 21139,
+                    "missionType": "panel_mission",
+                    "missionId": 23010107,
+                    "seq": 1,
+                    "resourceBoxId": 2168
+                  }
+                ]
+              }
+            ],
+            "rewards": [
+              {
+                "id": 21140,
+                "missionType": "panel_mission_complete",
+                "missionId": 230101,
+                "seq": 1,
+                "resourceBoxId": 2169
+              }
+            ]
+          }
+        ]
+      }
+    ]
   }
 ]
