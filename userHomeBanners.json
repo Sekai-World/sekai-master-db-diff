@@ -22,27 +22,6 @@
     "endAt": 1798426799000
   },
   {
-    "homeBannerId": 1739,
-    "seq": 170,
-    "homeBannerType": "event",
-    "name": "[イベント]25時、ナイトコードで。 Memories_イベントバナー",
-    "assetbundleName": "event_memories_nig_2026",
-    "transitionDestinationType": "event",
-    "transitionDestinationId": 230,
-    "startAt": 1797832800000,
-    "endAt": 1798264799000
-  },
-  {
-    "homeBannerId": 1740,
-    "seq": 200,
-    "homeBannerType": "general",
-    "name": "セカイへようこそ大作戦！！_ホームバナーニーゴ",
-    "assetbundleName": "banner_cp_invite_friends_memories_nig",
-    "transitionDestinationType": "friend_invitation_campaign",
-    "startAt": 1797832800000,
-    "endAt": 1798264799000
-  },
-  {
     "homeBannerId": 1741,
     "seq": 150,
     "homeBannerType": "general",
@@ -129,5 +108,26 @@
     "transitionDestinationId": 4091,
     "startAt": 1798254000000,
     "endAt": 1798685999000
+  },
+  {
+    "homeBannerId": 1750,
+    "seq": 100,
+    "homeBannerType": "event",
+    "name": "[イベント]バーチャル・シンガー Memories_イベントバナー",
+    "assetbundleName": "event_memories_vs_2026",
+    "transitionDestinationType": "event",
+    "transitionDestinationId": 230,
+    "startAt": 1798264800000,
+    "endAt": 1798696799000
+  },
+  {
+    "homeBannerId": 1751,
+    "seq": 200,
+    "homeBannerType": "general",
+    "name": "セカイへようこそ大作戦！！_ホームバナーバーチャル・シンガー",
+    "assetbundleName": "friend_invitation_memories_vs",
+    "transitionDestinationType": "friend_invitation_campaign",
+    "startAt": 1798264800000,
+    "endAt": 1798696799000
   }
 ]
