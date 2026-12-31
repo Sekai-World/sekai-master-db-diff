@@ -11,27 +11,6 @@
     "url": "https:\/\/pjsekai.sega.jp\/index.html"
   },
   {
-    "homeBannerId": 1750,
-    "seq": 170,
-    "homeBannerType": "event",
-    "name": "[イベント]バーチャル・シンガー Memories_イベントバナー",
-    "assetbundleName": "event_memories_vs_2026",
-    "transitionDestinationType": "event",
-    "transitionDestinationId": 230,
-    "startAt": 1798264800000,
-    "endAt": 1798696799000
-  },
-  {
-    "homeBannerId": 1751,
-    "seq": 200,
-    "homeBannerType": "general",
-    "name": "セカイへようこそ大作戦！！_ホームバナーバーチャル・シンガー",
-    "assetbundleName": "friend_invitation_memories_vs",
-    "transitionDestinationType": "friend_invitation_campaign",
-    "startAt": 1798264800000,
-    "endAt": 1798696799000
-  },
-  {
     "homeBannerId": 1753,
     "seq": 50,
     "homeBannerType": "general",
@@ -41,6 +20,17 @@
     "transitionDestinationId": 4094,
     "startAt": 1798686000000,
     "endAt": 1799031599000
+  },
+  {
+    "homeBannerId": 1755,
+    "seq": 100,
+    "homeBannerType": "event",
+    "name": "[イベント]シャッフル正月イベ(えむ)_イベントバナー",
+    "assetbundleName": "event_operationsmile_2026",
+    "transitionDestinationType": "event",
+    "transitionDestinationId": 232,
+    "startAt": 1798696800000,
+    "endAt": 1799665200000
   },
   {
     "homeBannerId": 1756,
@@ -73,6 +63,39 @@
     "transitionDestinationType": "billing_shop_for_jewel",
     "startAt": 1798686000000,
     "endAt": 1799636399000
+  },
+  {
+    "homeBannerId": 1759,
+    "seq": 190,
+    "homeBannerType": "general",
+    "name": "カウントダウン2027ライブ",
+    "assetbundleName": "banner_virtuallive534",
+    "transitionDestinationType": "virtual_live",
+    "transitionDestinationId": 534,
+    "startAt": 1798696800000,
+    "endAt": 1798901999000
+  },
+  {
+    "homeBannerId": 1760,
+    "seq": 195,
+    "homeBannerType": "general",
+    "name": "ハッピーニューイヤー2027ライブ",
+    "assetbundleName": "banner_virtuallive535",
+    "transitionDestinationType": "virtual_live",
+    "transitionDestinationId": 535,
+    "startAt": 1798696800000,
+    "endAt": 1798988399000
+  },
+  {
+    "homeBannerId": 1761,
+    "seq": 170,
+    "homeBannerType": "general",
+    "name": "セカイ神社訴求用バナー",
+    "assetbundleName": "banner_sekai_jinja_2027",
+    "transitionDestinationType": "virtual_live",
+    "transitionDestinationId": 535,
+    "startAt": 1798696800000,
+    "endAt": 1799665199000
   },
   {
     "homeBannerId": 1762,
